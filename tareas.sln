@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tareas", "tareas\tareas.csproj", "{C6EDFFC6-5009-40C9-A747-5A367C996C91}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6EDFFC6-5009-40C9-A747-5A367C996C91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6EDFFC6-5009-40C9-A747-5A367C996C91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6EDFFC6-5009-40C9-A747-5A367C996C91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6EDFFC6-5009-40C9-A747-5A367C996C91}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96296331-5244-45E2-9410-F3A4E887E10E}
+	EndGlobalSection
+EndGlobal
